@@ -292,6 +292,8 @@ BE Final year Student at MMIT, Pune | Learning C/C++, Embedded Systems and Elect
 
 Email: [kedarisuraj18@gmail.com](mailto:kedarisuraj18@gmail.com)
 
+LinkedIn: [Suraj Kedari](https://www.linkedin.com/in/suraj-kedari-9342b7274)
+
 GitHub: [@kedarisuraj18](https://github.com/kedarisuraj18)
 
 ---
