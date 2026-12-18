@@ -288,6 +288,10 @@ typedef struct {
 
 **Suraj Kedari**
 
+BE Final year Student at MMIT, Pune | Learning C/C++, Embedded Systems and Electronics | Open to learning and internships.
+
+Email: [kedarisuraj18@gmail.com](mailto:kedarisuraj18@gmail.com)
+
 GitHub: [@kedarisuraj18](https://github.com/kedarisuraj18)
 
 ---
