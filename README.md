@@ -60,7 +60,7 @@ The code is split into small modules (console interface, contact operations, fil
 
 ## ~ System Architecture
 
-How the source files depend on each other:
+
 
 ```mermaid
 flowchart LR
@@ -166,7 +166,6 @@ The program reads and writes `Addressbook.csv` in the **current working director
 On startup the program reports how many contacts were loaded, then shows the menu:
 
 ```text
-Loaded 2 contact(s).
 
 ===== ADDRESS BOOK =====
 1. Create contact
@@ -263,7 +262,6 @@ typedef struct {
 - Edit and delete work **by name only** and act on the first matching contact
 - Phone numbers and emails are **not format-checked**, and duplicates are allowed
 - Commas inside a field break the CSV format
-- Ending input (Ctrl+D) exits **without saving**
 - `listContacts` accepts a `sortCriteria` argument, but sorting is not implemented yet
 
 ---
@@ -296,6 +294,7 @@ typedef struct {
 ## 👤 Author
 
 **Suraj Kedari**
+
 GitHub: [@kedarisuraj18](https://github.com/kedarisuraj18)
 
 ---
