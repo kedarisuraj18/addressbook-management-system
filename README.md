@@ -124,11 +124,6 @@ addressbook-management-system/
 
 ## ~ Getting Started
 
-### Prerequisites
-
-- **GCC** (or any C11 compiler)
-- **Make**
-
 ### Build and run
 
 ```bash
@@ -154,8 +149,6 @@ To remove build output:
 ```bash
 make clean
 ```
-
-> The Makefile builds with `-Wall -Wextra -Wpedantic -Werror -O2`, so any compiler warning stops the build.
 
 The program reads and writes `Addressbook.csv` in the **current working directory**, so run it from the folder where you want your data kept.
 
