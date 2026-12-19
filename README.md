@@ -36,9 +36,9 @@
 
 ## ~ Overview
 
-The **Address Book Management System** is a console application for managing contacts from the terminal. Contacts live in memory while the program runs and are written to a **CSV file** when you save, so your data is still there the next time you start it.
+A menu-driven Address Book Management System developed in C that allows users to create, search, edit, delete and display contact records. It uses structures, arrays and CSV file handling for contact management and persistent data storage, with a simple command-line interface for easy interaction.
 
-The code is split into small modules (console interface, contact operations, file persistence, sample data), which keeps it easy to read and extend.
+The project follows a modular approach, separating contact operations, menu handling and file management for better code organisation and maintainability.
 
 ---
 
@@ -136,12 +136,6 @@ make
 
 # 3. Run
 ./addressbook
-```
-
-To compile without Make:
-
-```bash
-gcc -std=c11 -Wall -Wextra -Wpedantic main.c contact.c file.c populate.c -o addressbook
 ```
 
 To remove build output:
@@ -288,13 +282,11 @@ typedef struct {
 
 **Suraj Kedari**
 
-BE Final year Student at MMIT, Pune | Learning C/C++, Embedded Systems and Electronics | Open to learning and internships.
+BE Final year Student at MMIT, Pune | C/C++, Embedded Systems and Electronics | Open to learning and internships.
 
 Email: [kedarisuraj18@gmail.com](mailto:kedarisuraj18@gmail.com)
 
 LinkedIn: [Suraj Kedari](https://www.linkedin.com/in/suraj-kedari-9342b7274)
-
-GitHub: [@kedarisuraj18](https://github.com/kedarisuraj18)
 
 ---
 
